@@ -1,11 +1,7 @@
 # ifndef PLAYER_H
-
 # define PLAYER_H
-
 # include card.h
-
 # define MAX_DECK 30
-
 # define MAX_QUEUE 10
 
 typedef struct {
@@ -22,9 +18,8 @@ typedef struct {
 
     int deckTop;
 
-
-
-    // Hand
+*/ Hand
+    \*
 
     MonsterCard hand[5];
 
@@ -32,7 +27,8 @@ typedef struct {
 
 
 
-    // Queues
+    */Queues
+        *\
 
     MonsterCard atkQueue[MAX_QUEUE];
 
@@ -46,7 +42,8 @@ typedef struct {
 
 } Player;
 
-// 🔑 Prototypes: These inform main.c that these functions exist
+ */Prototypes: These inform main.c that these functions exist
+*\
 
 void initPlayer(Player *p, char *playerName);
 
