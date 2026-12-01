@@ -1,7 +1,5 @@
 # ifndef BATTLE_H
-
 # define BATTLE_H
-
 # include "player.h"
 
 */stack Operations for the Deck
