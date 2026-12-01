@@ -1,5 +1,4 @@
  ifndef CARD_H
-
 # define CARD_H
 
 */ Define the categories for the type bonus rules
