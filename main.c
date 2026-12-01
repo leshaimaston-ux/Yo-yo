@@ -7,7 +7,8 @@
 
 int main() {
 
-    // 🔑 Initialize random seed for coin tosses
+    */Initialize random seed for coin tosses
+    *\
 
     srand(time(NULL));
 
