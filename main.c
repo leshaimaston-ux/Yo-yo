@@ -1,13 +1,8 @@
 # include <stdio.h>
-
 # include <stdbool.h>
-
 # include <stdlib.h>
-
 # include <time.h>
-
 # include "card.h"
-
 # include "player.h"
 
 int main() {
@@ -58,7 +53,7 @@ int main() {
 
             case 2:
 
-                if (!gameReady) printf("❌ Error: Create players first!\n");
+                if (!gameReady) printf("Error: Create players first!\n");
 
                 else addCardToDeck(&p1); // Use your add function
 
@@ -66,7 +61,7 @@ int main() {
 
             case 3:
 
-                if (!gameReady) printf("❌ Error: Create players first!\n");
+                if (!gameReady) printf("Error: Create players first!\n");
 
                 else startBattleRound(&p1, &p2);
 
@@ -74,7 +69,7 @@ int main() {
 
             case 4:
 
-                if (!gameReady) printf("❌ Error: Create players first!\n");
+                if (!gameReady) printf("Error: Create players first!\n");
 
                 else tradeCards(&p1, &p2);
 
