@@ -1,5 +1,4 @@
 # include <stdio.h>
-
 # include "battle.h"
 
 */ STACK: Deck Management
