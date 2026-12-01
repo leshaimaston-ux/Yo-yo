@@ -1,2 +1,2 @@
 # Yo-yo
-The game
+The game for class
