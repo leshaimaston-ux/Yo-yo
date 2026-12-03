@@ -1,33 +1,19 @@
-# include <stdio.h>
-# include <string.h>
-# include "card.h"
+#ifndef BATTLE_H
+#define BATTLE_H
 
-*/Logic: Calculate Type Bonus
-\*
-int calculateBonus(MonsterCard attacker, MonsterCard defender) {
+#include "player.h"
 
-    // Example: Fire gets +200 ATK against Earth
+/* Stack Operations for the Deck */
+void pushDeck(Player *p, MonsterCard card);
+MonsterCard popDeck(Player *p);
 
-    if (attacker.type == FIRE && defender.type == EARTH) return 200;
+/* Queue Operations for Battle Modes */
+void enqueue(MonsterCard queue[], int *rear, MonsterCard card);
+MonsterCard dequeue(MonsterCard queue[], int *front);
 
-    return 0;
+/* Battle Resolution Logic */
+void startBattleRound(Player *p1, Player *p2);
+void resolveBattle(Player *p1, Player *p2);
+void refillHand(Player *p);
 
-}
-
-*/ Logic: Validate Card Data
-\*
-int validateCard(MonsterCard c) {
-
-    if (c.atk < 0 || c.def < 0) return 0; // Invalid if negative
-
-    return 1;
-
-}
-
-*/ Logic: Display Card Info
-\*
-void displayCard(MonsterCard c) {
-
-    printf("Name: %s | ATK: %d | DEF: %d\n", c.name, c.atk, c.def);
-
-}
+#endif
